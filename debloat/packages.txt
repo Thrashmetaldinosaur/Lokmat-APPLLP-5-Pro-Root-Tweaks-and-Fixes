@@ -1,0 +1,15 @@
+com.sprots.wiiteer.fitness
+com.wiite.wiite_heartrate
+com.wiite.wiite_sleep
+com.wiite.wiite_bloodoxygen
+com.wiite.breathtraining
+com.wiite.healthcenter
+com.wiite.agingtest
+com.wiite.reliabletest
+com.mediatek.ygps
+com.mediatek.mdmlsample
+com.debug.loggerui
+com.mediatek.engineermode
+com.wiite.dev
+com.wiite.wiitestore
+com.wiite.cleantask

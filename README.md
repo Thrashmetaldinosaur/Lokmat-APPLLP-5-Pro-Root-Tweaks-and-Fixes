@@ -11,6 +11,7 @@ Tested on Android 15, build LOKMAT_APPLLP_5_PRO_EN_20261017, device YZL_C30_GD13
 See [installation and rollback](watchface/INSTALL.md). Obtain Vector v2.2 from its upstream project.
 
 ## Other device status
-Magisk root, OEM debloat and persistent Light Doze were completed in the project; Deep Doze is intentionally disabled. Google Services Framework registration has been submitted. Reusable root, debloat and Doze packages are not included in this initial commit pending source verification.
+Magisk root, OEM debloat and persistent Light Doze were completed in the project; Deep Doze is intentionally disabled. Google Services Framework registration has been submitted. See [root guide](root/README.md), [debloat](debloat/README.md), and [Light Doze module](light-doze/README.md).
 
 No confidential OEM firmware or device-specific backups are included.
+
