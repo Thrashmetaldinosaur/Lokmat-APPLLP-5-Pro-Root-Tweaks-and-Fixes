@@ -16,3 +16,6 @@ Magisk root, OEM debloat and persistent Light Doze were completed in the project
 No confidential OEM firmware or device-specific backups are included.
 
 
+
+- [File Manager Plus default document picker](File-Manager-Plus-Default-Picker/README.md) — tested on the 5 Pro; Android preferred OPEN_DOCUMENT handler.
+- [RoundCascade circular HeliBoard keyboard](RoundCascade-Circular-Keyboard/README.md) — tested 480×480 QWERTY and functional rows for the 5 Pro.
