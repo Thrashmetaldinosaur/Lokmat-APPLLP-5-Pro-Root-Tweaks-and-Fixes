@@ -1,0 +1,6 @@
+id=appllp5_breezy_bridge
+name=APPLLP 5 Pro - Breezy Weather Watchface Bridge
+version=1.0
+versionCode=1
+author=APPLLP5 local watch project
+description=Read Breezy Weather locally and update OEM watchface temperature/icon every ten minutes. Uses read-only SQLite and root, does not change Fahrenheit or network settings.
