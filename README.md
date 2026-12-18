@@ -20,3 +20,4 @@ No confidential OEM firmware or device-specific backups are included.
 - [File Manager Plus default document picker](File-Manager-Plus-Default-Picker/README.md) — tested on the 5 Pro; Android preferred OPEN_DOCUMENT handler.
 - [RoundCascade circular HeliBoard keyboard](RoundCascade-Circular-Keyboard/README.md) — tested 480×480 QWERTY and functional rows for the 5 Pro.
 - [Show secure screens in scrcpy (No FLAG_SECURE v1.0)](Show-Secure-Screens-in-scrcpy/README.md) — tested on the 5 Pro Dec 17, 2026; System Framework-scoped Vector module so scrcpy and screenshots capture sign-in screens such as Audible's instead of black.
+- [System-wide 25° display tilt](System-Wide-Tilt/README.md): ported from the APPLLP 7 Pro and tested on the 5 Pro on Dec 17, 2026. Includes the Quick Settings Tilt tile and the All Apps touch fix.
