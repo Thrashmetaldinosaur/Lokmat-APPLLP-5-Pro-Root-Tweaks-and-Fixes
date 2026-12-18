@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="com.appllp5.quickcenterslot6" android:versionCode="1" android:versionName="1.0">
+  <uses-sdk android:minSdkVersion="26" android:targetSdkVersion="32" />
+  <application android:label="APPLLP5 Left Panel Slot 6 v1.0" android:allowBackup="false" android:hasCode="true">
+    <meta-data android:name="xposedmodule" android:value="true" />
+    <meta-data android:name="xposeddescription" android:value="Replaces the fixed all-apps button (6th Quick Apps slot) on the left panel with a chosen app, default Emby. Scope ONLY to com.android.launcher3." />
+    <meta-data android:name="xposedminversion" android:value="93" />
+    <meta-data android:name="xposedscope" android:resource="@array/scope" />
+  </application>
+</manifest>
