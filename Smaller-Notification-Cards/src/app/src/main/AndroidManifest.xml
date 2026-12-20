@@ -1,0 +1,9 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="com.appllp5.compact" android:versionCode="1" android:versionName="1.0">
+  <uses-sdk android:minSdkVersion="26" android:targetSdkVersion="32" />
+  <application android:label="APPLLP5 Compact Notifications v1.0" android:allowBackup="false" android:hasCode="true">
+    <meta-data android:name="xposedmodule" android:value="true" />
+    <meta-data android:name="xposeddescription" android:value="Smaller OEM notification cards (port of APPLLP7 v3.4). Scope ONLY to com.android.launcher3. Exact APPLLP 5 Pro build." />
+    <meta-data android:name="xposedminversion" android:value="93" />
+    <meta-data android:name="xposedscope" android:resource="@array/scope" />
+  </application>
+</manifest>

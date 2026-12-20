@@ -23,3 +23,7 @@ No confidential OEM firmware or device-specific backups are included.
 - [System-wide 25° display tilt](System-Wide-Tilt/README.md): ported from the APPLLP 7 Pro and tested on the 5 Pro on Dec 17, 2026. Includes the Quick Settings Tilt tile and the All Apps touch fix.
 - [Swipe-down panel order + Wireless ADB tile](Quick-Settings-Order-and-Wireless-ADB/README.md): tested on the 5 Pro on Dec 17, 2026. Adds a Wireless ADB tile that opens Wireless debugging and sets a custom tile layout.
 - [Left panel quick apps + Emby in slot 6](Left-Panel-Quick-Apps-and-Emby/README.md): tested on the 5 Pro on Dec 18, 2026. Sets four quick apps, hides the widget cards and forces Emby into the fixed 6th slot.
+- [Crown turns change the volume](Crown-Turns-Volume/README.md): tested on the 5 Pro on Dec 20, 2026. A small root helper turns crown rotation into Volume Up/Down instead of scrolling. Pressing the crown is still Back.
+- [Smaller notification cards](Smaller-Notification-Cards/README.md): tested on the 5 Pro on Dec 20, 2026. The 7 Pro's Compact Notifications v3.4 rebuilt for the 5 Pro (smaller text and icons, more cards on screen).
+- [Charging screen: tap to close](Charging-Screen-Tap-to-Dismiss/README.md): tested on the 5 Pro on Dec 20, 2026. The unchanged 7 Pro module; the 5 Pro uses the same charging app.
+- [WhatsApp as a linked device](WhatsApp-Linked-Device/README.md): tested on the 5 Pro on Dec 20, 2026. How to get WhatsApp's "Log in" QR code on the watch without registering it as your main phone.

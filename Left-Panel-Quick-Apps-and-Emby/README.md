@@ -42,3 +42,7 @@ Disable the module in Vector, then push the backup database the same way.
 ## Build
 `python build.py` (JDK 17 + Android SDK build-tools 35.0.0 + android-35 platform; signs with the debug keystore).
 The `src/stubs` folder holds compile-only Xposed API stubs. No OEM source is included.
+
+## Update, Dec 20, 2026
+T-Mobile Tuesdays was removed and **Play Store** (`com.android.vending/.AssetBrowserActivity`) added in its place, using the same database method.
+The stock picker's + button does nothing once the row is full, so edit the database instead.
