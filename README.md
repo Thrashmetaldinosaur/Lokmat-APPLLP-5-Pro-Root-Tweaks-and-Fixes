@@ -27,3 +27,5 @@ No confidential OEM firmware or device-specific backups are included.
 - [Smaller notification cards](Smaller-Notification-Cards/README.md): tested on the 5 Pro on Dec 20, 2026. The 7 Pro's Compact Notifications v3.4 rebuilt for the 5 Pro (smaller text and icons, more cards on screen).
 - [Charging screen: tap to close](Charging-Screen-Tap-to-Dismiss/README.md): tested on the 5 Pro on Dec 20, 2026. The unchanged 7 Pro module; the 5 Pro uses the same charging app.
 - [WhatsApp as a linked device](WhatsApp-Linked-Device/README.md): tested on the 5 Pro on Dec 20, 2026. How to get WhatsApp's "Log in" QR code on the watch without registering it as your main phone.
+- [Left panel: finger taps open apps](Left-Panel-Tap-Fix/README.md): tested on the 5 Pro on Dec 20, 2026. Fixes left-panel apps not opening with a real finger; the launcher read every tap as a swipe on round screens.
+- [Make apps larger in square-screen mode](Square-Apps-Larger/README.md): tested on the 5 Pro on Dec 20, 2026. The 7 Pro's Square Scale module, set to 0.80 for the 5 Pro so corners don't clip.

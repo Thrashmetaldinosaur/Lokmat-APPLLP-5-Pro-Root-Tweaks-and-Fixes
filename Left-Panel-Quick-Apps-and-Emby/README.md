@@ -46,3 +46,5 @@ The `src/stubs` folder holds compile-only Xposed API stubs. No OEM source is inc
 ## Update, Dec 20, 2026
 T-Mobile Tuesdays was removed and **Play Store** (`com.android.vending/.AssetBrowserActivity`) added in its place, using the same database method.
 The stock picker's + button does nothing once the row is full, so edit the database instead.
+
+If tapping a quick app with your finger does nothing, install the [left panel tap fix](../Left-Panel-Tap-Fix/README.md).
