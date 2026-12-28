@@ -1,5 +1,7 @@
 # Make apps larger in square-screen mode
 
+> **Replaced on Dec 27, 2026** by [Square and rectangle modes that work in every app](../Square-and-Rectangle-Modes/README.md), which also fixes rectangle and the apps that ignored the tile. Kept here for reference.
+
 Tested on the APPLLP 5 Pro on Dec 20, 2026 (build LOKMAT_APPLLP_5_PRO_EN_20261017, Vector v2.2).
 
 The screen-type tile in the swipe-down panel shrinks the current app into a square so square or portrait layouts fit the round screen. The stock preset makes the square small. This makes it as large as possible on the 5 Pro without clipping the corners.

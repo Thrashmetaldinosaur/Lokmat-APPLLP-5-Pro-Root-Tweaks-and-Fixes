@@ -29,3 +29,4 @@ No confidential OEM firmware or device-specific backups are included.
 - [WhatsApp as a linked device](WhatsApp-Linked-Device/README.md): tested on the 5 Pro on Dec 20, 2026. How to get WhatsApp's "Log in" QR code on the watch without registering it as your main phone.
 - [Left panel: finger taps open apps](Left-Panel-Tap-Fix/README.md): tested on the 5 Pro on Dec 20, 2026. Fixes left-panel apps not opening with a real finger; the launcher read every tap as a swipe on round screens.
 - [Make apps larger in square-screen mode](Square-Apps-Larger/README.md): tested on the 5 Pro on Dec 20, 2026. The 7 Pro's Square Scale module, set to 0.80 for the 5 Pro so corners don't clip.
+- [Square and rectangle modes that work in every app](Square-and-Rectangle-Modes/README.md): Dec 27, 2026. Replaces Square Scale. Chrome, Settings and recents now follow the Aspect ratio tile, and both shapes fit the round screen.
