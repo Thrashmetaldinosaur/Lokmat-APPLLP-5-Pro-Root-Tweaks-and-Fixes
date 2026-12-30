@@ -1,8 +1,8 @@
 # Square and rectangle modes that work in every app
 
-One Vector (LSPosed) module for both the APPLLP 5 Pro and the APPLLP 7 Pro: `com.appllp5.screenmodes`, **APPLLP Screen Modes v1.6**. It replaces [Square Scale](../Square-Apps-Larger/README.md).
+One Vector (LSPosed) module for both the APPLLP 5 Pro and the APPLLP 7 Pro: `com.appllp5.screenmodes`, **APPLLP Screen Modes v1.7**. It replaces [Square Scale](../Square-Apps-Larger/README.md).
 
-APK SHA-256: `f17ecd14809c7a40eaf18068454d6af543615c9bf0fdca952cd2a1dc0711cecb`
+APK SHA-256: `35572d210a1363c41ba9f3140a1d8dce4d37355df8f33183fce93264fc664e89`
 
 ## What was wrong
 
@@ -25,18 +25,18 @@ The Aspect ratio tile in the swipe-down panel cycles through off, square and rec
 | Rectangle | 0.86 | 0.83 |
 
   At 0.74 only the bare tips of the square's corners touch the edge. The largest square with nothing cut off at all is 0.707, and the largest rectangle is 0.832.
-- **These stay full size:** the home screen, app drawer, side panels, charging screen and ambient clock.
+- **These stay full size:** the home screen, app drawer, side panels, charging screen, ambient clock and the Glance Auto wrist-raise clock (added in v1.7).
 
 ## Known limits
 
-- **Quick settings and notifications look smaller when opened over an app in rectangle.** That is stock behavior. Rectangle switches the whole display to 1.5 times its height (480x720 on the 5 Pro, 466x699 on the 7 Pro), so everything drawn over the app shrinks as well. Versions 1.3 and 1.4 switched the display back while a panel was open, but the visible jump was worse, so it was removed.
+- **Quick settings, notifications and the wrist-raise clock look smaller when opened over an app in rectangle.** That is stock behavior. Rectangle switches the whole display to 1.5 times its height (480x720 on the 5 Pro, 466x699 on the 7 Pro), so everything drawn over the app shrinks as well. Versions 1.3 and 1.4 switched the display back while a panel was open, but the visible jump was worse, so it was removed.
 - Apps made for a short round screen, such as Calculator and Files, sit in the top part of the rectangle with empty space below. They look better in square.
 - **The touch correction only works in apps in the module's scope.** Newly installed apps have to be added: tick them in Vector, or run `scope-all-apps.sh` again.
 
 ## Install
 
 ```
-adb install -r --no-incremental APPLLP5-Screen-Modes-v1.6.apk
+adb install -r --no-incremental APPLLP5-Screen-Modes-v1.7.apk
 adb push scope-all-apps.sh /data/local/tmp/
 adb shell su -c "sh /data/local/tmp/scope-all-apps.sh"
 adb shell su -c "/data/adb/lspd/cli modules enable com.appllp5.screenmodes"
@@ -60,9 +60,9 @@ Range 0.5 to 1.0. Applies the next time you pick that mode from the tile.
 
 ## Testing
 
-- **v1.6 has not been run on the 5 Pro yet.** The touch correction was tested on the 7 Pro only (see its page).
+- **v1.6 and v1.7 have not been run on the 5 Pro yet.** The touch correction and full-size wrist-raise clock were tested on the 7 Pro only (see its page).
 - **5 Pro** (build LOKMAT_APPLLP_5_PRO_EN_20261017, Vector v2.2, Dec 27, 2026): sizes, app list and recents were tested with v1.1 to v1.3 in Chrome, Settings, Clock, Calculator and Files, and with the real tile. v1.5 has that same code without the panel resizing. The v1.5 build itself has so far only been run on the 7 Pro.
-- **7 Pro** (build LOKMAT_APPLLP_7_PRO_C30_EN_V1.2_20261201): v1.6 is installed and tested. See the [7 Pro repo](https://github.com/Thrashmetaldinosaur/lokmat-appllp-7-pro-root-and-fixes/tree/main/Firmware-V1.2-20261201/Square-and-Rectangle-Modes).
+- **7 Pro** (build LOKMAT_APPLLP_7_PRO_C30_EN_V1.2_20261201): v1.7 is installed and tested. See the [7 Pro repo](https://github.com/Thrashmetaldinosaur/lokmat-appllp-7-pro-root-and-fixes/tree/main/Firmware-V1.2-20261201/Square-and-Rectangle-Modes).
 
 ## How it works
 
