@@ -1,8 +1,8 @@
 # Square and rectangle modes that work in every app
 
-One Vector (LSPosed) module for both the APPLLP 5 Pro and the APPLLP 7 Pro: `com.appllp5.screenmodes`, **APPLLP Screen Modes v1.8**. It replaces [Square Scale](../Square-Apps-Larger/README.md).
+One Vector (LSPosed) module for both the APPLLP 5 Pro and the APPLLP 7 Pro: `com.appllp5.screenmodes`, **APPLLP Screen Modes v1.9**. It replaces [Square Scale](../Square-Apps-Larger/README.md).
 
-APK SHA-256: `f7a3727fe7e5d18edc0f6c90c42346fa57846fa771649d5a6ba7ead85f502be8`
+APK SHA-256: `c0becec503c8e40968a0316566aa45423b54f8c8a0e8c4d87b27446706f5ec50`
 
 ## What was wrong
 
@@ -19,6 +19,7 @@ The Aspect ratio tile in the swipe-down panel cycles through off, square and rec
 - **Taps land where they should** in apps that use a tap's real screen position, such as YouTube (new in v1.6).
 - **App drawer taps are more forgiving**, tilted or not (new in v1.8). The stock drawer ignored a tap if the finger slid even 2 pixels or stayed down longer than 0.35 seconds. Now it can slide up to 12 pixels and stay down up to 0.5 seconds.
 - **Long press in the app drawer works while the watch is tilted** (new in v1.8). Before, it did nothing with [system-wide tilt](../System-Wide-Tilt/README.md) on.
+- **Buttons just above the keyboard work while the watch is tilted** (new in v1.9). Before, the keyboard took the tap. WhatsApp's send button did nothing, for example.
 - **Sizes that fit the round screen:**
 
 | Mode | Stock | Module |
@@ -38,7 +39,7 @@ The Aspect ratio tile in the swipe-down panel cycles through off, square and rec
 ## Install
 
 ```
-adb install -r --no-incremental APPLLP5-Screen-Modes-v1.8.apk
+adb install -r --no-incremental APPLLP5-Screen-Modes-v1.9.apk
 adb push scope-all-apps.sh /data/local/tmp/
 adb shell su -c "sh /data/local/tmp/scope-all-apps.sh"
 adb shell su -c "/data/adb/lspd/cli modules enable com.appllp5.screenmodes"
@@ -62,9 +63,10 @@ Range 0.5 to 1.0. Applies the next time you pick that mode from the tile.
 
 ## Testing
 
+- **v1.9 has not been run on the 5 Pro yet.** The tilted keyboard fix was tested on the 7 Pro only (see its page). If it causes trouble, v1.8 is in this folder's history.
 - **5 Pro, v1.8** (Dec 31, 2026), after a reboot: square at 0.74, a YouTube ReVanced bottom icon in square, drawer taps that slide 6 pixels or last 0.38 seconds, and long press in the drawer while tilted 25 degrees. Taps were sent by command. Not tested on the 5 Pro: v1.8 in rectangle, or the wrist-raise clock, which isn't installed there.
 - **5 Pro** (build LOKMAT_APPLLP_5_PRO_EN_20261017, Vector v2.2, Dec 27, 2026): sizes, app list and recents were tested with v1.1 to v1.3 in Chrome, Settings, Clock, Calculator and Files, and with the real tile.
-- **7 Pro** (build LOKMAT_APPLLP_7_PRO_C30_EN_V1.2_20261201): v1.8 is installed and tested. See the [7 Pro repo](https://github.com/Thrashmetaldinosaur/lokmat-appllp-7-pro-root-and-fixes/tree/main/Firmware-V1.2-20261201/Square-and-Rectangle-Modes).
+- **7 Pro** (build LOKMAT_APPLLP_7_PRO_C30_EN_V1.2_20261201): v1.9 is installed and tested. See the [7 Pro repo](https://github.com/Thrashmetaldinosaur/lokmat-appllp-7-pro-root-and-fixes/tree/main/Firmware-V1.2-20261201/Square-and-Rectangle-Modes).
 
 ## How it works
 
@@ -73,6 +75,7 @@ Range 0.5 to 1.0. Applies the next time you pick that mode from the tile.
 - In the launcher it shrinks the recents cards by the same scale. Recents is drawn in the home screen's own window, which has to stay full size.
 - In each app in the scope it corrects touches. The watch shrinks the app's window, and Android converts a touch's position inside the window (`getX()`) but leaves its raw position (`getRawX()`) in real screen pixels, while the app's own layout is still full size. YouTube's bottom bar appears to use the raw position. Each touch is rebuilt as it enters the window so both agree. When the modes are off they already agree and the touch is left alone.
 - In the launcher it also makes a touch's raw position agree with its corrected one. Tilt turns `getX()` but not `getRawX()`, and the app drawer compares the two, so in tilt every long press looked like a swipe. A finger that has moved less than 12 pixels is reported at the spot where it landed.
+- Also in `system_server`, it checks each touch that starts while tilt is on and the keyboard is open. Android keeps a window's touch area as an upright box, so the tilted keyboard gets the box around its turned shape, which also covers part of the app. A touch outside the real keyboard is handed to the app with Android's own `transferTouchGesture`. The code is in `TiltKeyboard.java`.
 
 There is no background script and no polling.
 
