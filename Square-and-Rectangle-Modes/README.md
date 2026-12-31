@@ -63,7 +63,7 @@ Range 0.5 to 1.0. Applies the next time you pick that mode from the tile.
 
 ## Testing
 
-- **v1.9 has not been run on the 5 Pro yet.** The tilted keyboard fix was tested on the 7 Pro only (see its page). If it causes trouble, v1.8 is in this folder's history.
+- **5 Pro, v1.9** (Dec 31, 2026), after a reboot, tilted 25 degrees: a button beside the keyboard in YouTube ReVanced's search, with the tap sent by command. The 7 Pro page lists more tests.
 - **5 Pro, v1.8** (Dec 31, 2026), after a reboot: square at 0.74, a YouTube ReVanced bottom icon in square, drawer taps that slide 6 pixels or last 0.38 seconds, and long press in the drawer while tilted 25 degrees. Taps were sent by command. Not tested on the 5 Pro: v1.8 in rectangle, or the wrist-raise clock, which isn't installed there.
 - **5 Pro** (build LOKMAT_APPLLP_5_PRO_EN_20261017, Vector v2.2, Dec 27, 2026): sizes, app list and recents were tested with v1.1 to v1.3 in Chrome, Settings, Clock, Calculator and Files, and with the real tile.
 - **7 Pro** (build LOKMAT_APPLLP_7_PRO_C30_EN_V1.2_20261201): v1.9 is installed and tested. See the [7 Pro repo](https://github.com/Thrashmetaldinosaur/lokmat-appllp-7-pro-root-and-fixes/tree/main/Firmware-V1.2-20261201/Square-and-Rectangle-Modes).
